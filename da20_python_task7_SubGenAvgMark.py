@@ -43,16 +43,16 @@ if __name__ == '__main__':
                 m_sub1.append(firstSubMark)
 
             if subMark:
-                firstSubMark = subMark[1]
-                m_sub2.append(firstSubMark)
+                secondSubMark = subMark[1]
+                m_sub2.append(secondSubMark)
 
             if subMark:
-                firstSubMark = subMark[2]
-                m_sub3.append(firstSubMark)
+                thirdSubMark = subMark[2]
+                m_sub3.append(thirdSubMark)
 
             if subMark:
-                firstSubMark = subMark[3]
-                m_sub4.append(firstSubMark)
+                fourthSubMark = subMark[3]
+                m_sub4.append(fourthSubMark)
 
             totalMaleStud += 1
 
@@ -64,16 +64,16 @@ if __name__ == '__main__':
                 f_sub1.append(firstSubMark)
 
             if subMark:
-                firstSubMark = subMark[1]
-                f_sub2.append(firstSubMark)
+                secondSubMark = subMark[1]
+                f_sub2.append(secondSubMark)
 
             if subMark:
-                firstSubMark = subMark[2]
-                f_sub3.append(firstSubMark)
+                thirdSubMark = subMark[2]
+                f_sub3.append(thirdSubMark)
 
             if subMark:
-                firstSubMark = subMark[3]
-                f_sub4.append(firstSubMark)
+                fourthSubMark = subMark[3]
+                f_sub4.append(fourthSubMark)
 
             totalFemaleStud += 1
 
@@ -132,3 +132,8 @@ if __name__ == '__main__':
 # Average mark for male in subject 4 is  91.4
 # Average mark for female in subject 4 is  83.25
 #--------------------------------------------------
+
+
+
+
+
