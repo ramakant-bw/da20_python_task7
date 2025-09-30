@@ -42,15 +42,12 @@ if __name__ == '__main__':
                 firstSubMark = subMark[0]
                 m_sub1.append(firstSubMark)
 
-            if subMark:
                 secondSubMark = subMark[1]
                 m_sub2.append(secondSubMark)
 
-            if subMark:
                 thirdSubMark = subMark[2]
                 m_sub3.append(thirdSubMark)
 
-            if subMark:
                 fourthSubMark = subMark[3]
                 m_sub4.append(fourthSubMark)
 
@@ -63,15 +60,12 @@ if __name__ == '__main__':
                 firstSubMark = subMark[0]
                 f_sub1.append(firstSubMark)
 
-            if subMark:
                 secondSubMark = subMark[1]
                 f_sub2.append(secondSubMark)
 
-            if subMark:
                 thirdSubMark = subMark[2]
                 f_sub3.append(thirdSubMark)
 
-            if subMark:
                 fourthSubMark = subMark[3]
                 f_sub4.append(fourthSubMark)
 
@@ -82,6 +76,7 @@ if __name__ == '__main__':
 
     # print(totalMaleStud)
     # print(totalFemaleStud)
+    
 
     avgSubMarks= avgMarksSub(m_sub1, totalMaleStud)
     print(f'Average mark of male in subject 1 is  {avgSubMarks}')
@@ -137,3 +132,4 @@ if __name__ == '__main__':
 
 
 
+#.

@@ -31,17 +31,15 @@ if __name__ == '__main__':
             firstSubMark = subMark[0]
             sub1.append(firstSubMark)
 
-        if subMark:
             secondSubMark = subMark[1]
             sub2.append(secondSubMark)
 
-        if subMark:
             thirdSubMark = subMark[2]
             sub3.append(thirdSubMark)
 
-        if subMark:
             fourthSubMark = subMark[3]
             sub4.append(fourthSubMark)
+
 
     print('--'*25)
     avgSubMarks= avgMarksSub(sub1)
@@ -69,8 +67,7 @@ if __name__ == '__main__':
     # print(sub3)
     # print(sub4)
 
-            
-
+        
 # --------------------------------------------------
 # Average mark for subject 1 is  85.77777777777777
 # --------------------------------------------------
@@ -84,3 +81,4 @@ if __name__ == '__main__':
 
 
 
+#.
