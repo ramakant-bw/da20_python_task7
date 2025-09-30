@@ -76,7 +76,7 @@ if __name__ == '__main__':
 
     # print(totalMaleStud)
     # print(totalFemaleStud)
-    
+
 
     avgSubMarks= avgMarksSub(m_sub1, totalMaleStud)
     print(f'Average mark of male in subject 1 is  {avgSubMarks}')
@@ -115,18 +115,18 @@ if __name__ == '__main__':
             
 
 # --------------------------------------------------
-# Average mark for male in subject 1 is  90.4
-# Average mark for female in subject 1 is  80.0
+# Average mark of male in subject 1 is  90.4
+# Average mark of female in subject 1 is  80.0
 # --------------------------------------------------
-# Average mark for male in subject 2 is  91.4
-# Average mark for female in subject 2 is  81.25
+# Average mark of male in subject 2 is  91.4
+# Average mark of female in subject 2 is  81.25
 # --------------------------------------------------
-# Average mark for male in subject 3 is  91.8
-# Average mark for female in subject 3 is  77.5
+# Average mark of male in subject 3 is  91.8
+# Average mark of female in subject 3 is  77.5
 # --------------------------------------------------
-# Average mark for male in subject 4 is  91.4
-# Average mark for female in subject 4 is  83.25
-#--------------------------------------------------
+# Average mark of male in subject 4 is  91.4
+# Average mark of female in subject 4 is  83.25
+# --------------------------------------------------
 
 
 
